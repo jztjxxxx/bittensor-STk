@@ -1,2 +1,2 @@
-# bittensor-gongxueying
+# bittensor-STk
 Bittensor共学营
